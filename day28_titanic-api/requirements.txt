@@ -1,0 +1,7 @@
+fastapi[standard]
+uvicorn
+requests
+pandas
+seaborn
+joblib
+scikit-learn==1.10.0
